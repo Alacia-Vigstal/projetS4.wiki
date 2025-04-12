@@ -1,7 +1,6 @@
-- Mécanique (structure)
 ---
 
-# Matériel utilisé (à modifier)
+# Matériel utilisé - structure (à modifier)
 
 | Composant                    | Quantité | Remarques                       |
 |------------------------------|----------|---------------------------------|
@@ -14,10 +13,9 @@
 
 ---
 
-- électronique (motorisation et contrôle)
 ---
 
-# Matériel utilisé
+# Matériel utilisé - électronique (motorisation et contrôle)
 
 | Composant                    | Quantité | Remarques                       |
 |------------------------------|----------|---------------------------------|
@@ -30,10 +28,9 @@
 
 ---
 
-- Logiciel (contrôleurs)
 ---
 
-# Matériel utilisé
+# Matériel utilisé - logiciel (contrôleurs) (à modifier)
 
 | Composant                    | Quantité | Remarques                       |
 |------------------------------|----------|---------------------------------|
