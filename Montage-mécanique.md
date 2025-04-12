@@ -4,6 +4,6 @@ Aperçu du modèle Onshape;
 
 [Retour à l'accueil](Home)
 
-[→ Étapes de montage](Montage-électrique)
+[→ Étapes de montage - électrique](Montage-électrique)
 
 [← Prérequis matériels](Matériel-requis)
