@@ -2,7 +2,7 @@
 
 Aperçu du modèle Onshape;
 
-[Retour à l'accueil](Home)
+[Retour à l'accueil](Accueil)
 
 [→ Étapes de montage - électrique](Montage-électrique)
 
