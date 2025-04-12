@@ -43,9 +43,7 @@
 
 ---
 
-Liens vers l’achat en ligne;
-
-Schémas de branchement (tu peux intégrer des images);
+Étapes d'assemblage;
 
 [Retour à l'accueil](Accueil)
 
