@@ -1,3 +1,9 @@
 Instructions de câblage;
 
 Schémas ou photos de montage;
+
+[Retour à l'accueil](Home)
+
+[→ Étapes de montage - logiciel](Installation-logicielle)
+
+[← Étapes de montage - mécanique](Montage-mécanique)
