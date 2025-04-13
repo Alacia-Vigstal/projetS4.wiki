@@ -1,7 +1,5 @@
 
-## Étapes d’assemblage du système physique
-
-### Base fixe:
+## Base fixe:
 
 - Tarauder les extrudés d'aluminium
 - Assembler le cadre principal (4 extrudés avec les 4 pates) avec des vis M5 et les insertions
@@ -11,7 +9,7 @@
 
 ---
 
-### Base mobile et effecteur
+## Base mobile et effecteur
 
 - Assembler l'effecteur (voir Onshape pour référence)
 - Fixer l'effecteur à son boitier extérieur
@@ -21,7 +19,7 @@
 
 ---
 
-### Boitiers mobiles
+## Boitiers mobiles
 
 - Fixer un moteur au côté extérieur des boitiers
 - Insérer les pignons sur chaque moteur
