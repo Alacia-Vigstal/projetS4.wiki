@@ -58,6 +58,4 @@ Le terminal devrais afficher la communication entre l’ESP32 et le Raspberry PI
 
 [Retour à l'accueil](Accueil)
 
-[→ Exécution et dépannage](Exécution-et-dépannage)
-
 [← Étapes de montage - électrique](Montage-électrique)
