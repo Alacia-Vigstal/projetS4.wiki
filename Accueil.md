@@ -12,7 +12,7 @@ Vous retrouverez les informations pertinentes visant à faciliter la réalisatio
 - Des indications par rapport à l'utilisation du projet, des conseils pour débugger et des suggestions d'améliorations
 
 
-Lien retour vers le dépôt principal;
+[Distribution logicielle](Code)
 
 [Table des matières](Home)
 
