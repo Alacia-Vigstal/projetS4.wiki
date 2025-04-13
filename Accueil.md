@@ -21,7 +21,7 @@ Ce Wiki rassemble toutes les informations nécessaires pour comprendre, assemble
 
 ## Navigation dans le Wiki
 
-[Retour au dépôt GitHub]()
+[Retour au dépôt GitHub](https://github.com/Alacia-Vigstal/projetS4)
 
 [Table des matières](Home)
 
