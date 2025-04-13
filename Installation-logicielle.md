@@ -4,7 +4,9 @@
 
 test_unitaire.cpp est le code qui doit être exécuté par le Esp32 alors que les autres fichiers sont destinés au Raspberry Pi 5
 
-# 2. Vérifier la version de python (notre code a été créer sur 3.13.2 aucune garantie du fonctionnement pour les futures versions)
+# 2. Vérifier la version de python 
+(notre code a été créer sur 3.13.2 aucune garantie du fonctionnement pour les futures versions)
+
 - Ouvrir un terminal sur un Raspberry Pi 5
 - python3 -version
 - Si pas installé: sudo apt install python3 python3-pip3.13.2
