@@ -1,5 +1,5 @@
 # 1. Copier les programmes sur une clé USB
-
+- De 
 
 # 2. Vérification de la version de python (notre code a été créer sur 3.13.2 aucune garantie du fonctionnement pour les futures versions)
 - Ouvrir un terminal sur un Raspberry Pi 5
