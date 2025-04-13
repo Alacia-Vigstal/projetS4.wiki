@@ -1,4 +1,3 @@
-# Page d’accueil
 
 Bienvenue sur le Wiki du projet de session 4 de l’équipe **Alacia Vigstal**!
 
