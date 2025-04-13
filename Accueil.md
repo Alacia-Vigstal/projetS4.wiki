@@ -8,9 +8,9 @@ Vous retrouverez les informations pertinentes visant à faciliter la réalisatio
 
 - Une liste du matériel utilisé pour le projet
 - Des explications par rapport au fonctionnement et à l'assemblage des différentes sections
-
-***
+- Des explications par rapport à l'installation logiciel et sa mise en service
 - 
+
 
 Lien retour vers le dépôt principal;
 
