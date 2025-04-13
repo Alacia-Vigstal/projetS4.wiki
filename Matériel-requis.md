@@ -40,7 +40,6 @@
 
 ---
 
-
 [Retour à l'accueil](Accueil)
 
 [→ Étapes de montage - mécanique](Montage-mécanique)
