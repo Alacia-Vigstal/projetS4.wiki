@@ -1,4 +1,3 @@
-# Matériel utilisé
 
 ---
 
