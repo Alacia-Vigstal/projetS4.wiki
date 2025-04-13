@@ -17,7 +17,7 @@ Ce Wiki rassemble toutes les informations nécessaires pour comprendre, assemble
 - Une liste du matériel utilisé pour le projet
 - Des explications par rapport au fonctionnement et à l'assemblage des différentes sections
 - Des explications par rapport à l'installation logiciel et sa mise en service
-- Des indications par rapport à l'utilisation du projet, des conseils pour débugger et des suggestions d'améliorations
+- Des indications par rapport à l'utilisation du projet et des conseils pour débugger
 
 ---
 
