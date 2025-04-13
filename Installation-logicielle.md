@@ -30,7 +30,7 @@ test_unitaire.cpp est le code qui doit être exécuté par le Esp32 alors que le
 
 ### Installation des librairies nécessaires
 
-- pip install subprocess time pyserial « INSERER AUTRES EXTENSIONS ICI »
+- pip install subprocess time pyserial svgpathtools
 
 ### Notes
 
