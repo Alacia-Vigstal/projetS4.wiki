@@ -1,6 +1,4 @@
 
----
-
 ## Structure mécanique (à modifier)
 
 | Composant                    | Quantité | Remarques                       |
