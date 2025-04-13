@@ -28,7 +28,7 @@
 | Composant                    | Quantité | Remarques                       |
 |------------------------------|----------|---------------------------------|
 | ESP32                        | 1        | Contrôleur principal            |
-| Raspberry Pi                 | 1        | Pour l’envoi des G-code         |
+| Raspberry Pi                 | 1        | Pour la génération et l’envoi des G-code         |
 
 ---
 
