@@ -1,5 +1,5 @@
 
-## Base fixe:
+## Base fixe
 
 - Tarauder les extrudés d'aluminium
 - Assembler le cadre principal (4 extrudés avec les 4 pates) avec des vis M5 et les insertions
