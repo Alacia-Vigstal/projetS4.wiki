@@ -1,6 +1,11 @@
+
 Instructions de câblage;
 
+---
+
 Schémas ou photos de montage;
+
+---
 
 [Retour à l'accueil](Accueil)
 
