@@ -40,7 +40,6 @@
 
 ---
 
-Étapes d'assemblage;
 
 [Retour à l'accueil](Accueil)
 
