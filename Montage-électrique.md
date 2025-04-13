@@ -4,6 +4,6 @@ Schémas ou photos de montage;
 
 [Retour à l'accueil](Accueil)
 
-[→ Étapes de montage - logiciel](Installation-logicielle)
+[→ Étapes d'installation logicielle](Installation-logicielle)
 
 [← Étapes de montage - mécanique](Montage-mécanique)
