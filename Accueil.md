@@ -1,18 +1,27 @@
-# Introduction au projet
-Bienvenu sur le Wiki du projet de session 4 de l’équipe Alacia Vigstal!
+# Page d’accueil
 
-Nous avons décidé de concevoir une découpeuse à tissu équipée d’un couteau rotatif. Ce système est un dérivé de la découpeuse laser et vise à améliorer cette solution pour l'utilisation avec différents types de tissus.
+Bienvenue sur le Wiki du projet de session 4 de l’équipe **Alacia Vigstal**!
 
-# Plan du Wiki
-Vous retrouverez les informations pertinentes visant à faciliter la réalisation du projet dans les différentes sections de ce Wiki. En voici un résumé:
+## Introduction au projet
+
+Nous avons conçu une découpeuse à tissu équipée d’un **couteau rotatif**, inspirée des découpeuses laser, mais mieux adaptée aux tissus variés. Le système permet la reproduction fidèle de tracés de découpes à partir de dessins SVG, transformés automatiquement en commandes G-code interprétables par la machine.
+
+---
+
+## Plan du Wiki
+
+Ce Wiki rassemble toutes les informations nécessaires pour comprendre, assembler et utiliser le système :
 
 - Une liste du matériel utilisé pour le projet
 - Des explications par rapport au fonctionnement et à l'assemblage des différentes sections
 - Des explications par rapport à l'installation logiciel et sa mise en service
 - Des indications par rapport à l'utilisation du projet, des conseils pour débugger et des suggestions d'améliorations
 
+---
 
-[Distribution logicielle](Code)
+## Navigation dans le Wiki
+
+[Retour au dépôt GitHub]()
 
 [Table des matières](Home)
 
