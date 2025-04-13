@@ -1,9 +1,12 @@
-# 1. Vérification de la version de python (notre code a été créer sur 3.13.2 aucune garantie du fonctionnement pour les futures versions)
+# 1. Copier les programmes sur une clé USB
+
+
+# 2. Vérification de la version de python (notre code a été créer sur 3.13.2 aucune garantie du fonctionnement pour les futures versions)
 - Ouvrir un terminal sur un Raspberry Pi 5
 - python3 -version
 - Si pas installé: sudo apt install python3 python3-pip3.13.2
 
-# 2. Création d’un environment Python
+# 3. Création d’un environment Python
 ## Installation de l’application qui permet les environnements python 
 - sudo apt install python3-venv 
 ## Activation de l’environnement
@@ -13,7 +16,7 @@
 ## Notes
 pySimpleGUI n’est plus disponible et a été discontinué, mais il est possible de trouver le logiciel archivé sur github.
 
-# 3. Lancement du logiciel d’affichage
+# 4. Lancement du logiciel d’affichage
 - python3 /chemin/vers/mon_programme.py
 ## Notes
 S’assurer que le port associé au ESP32 et celui auquel il est connecté est le même dans le code et que l’ESP32 a le bon programme installé.  
