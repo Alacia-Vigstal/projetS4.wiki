@@ -8,7 +8,7 @@
 | Insertions pour les extrudés      | 4        | Avec contrôle STEP/DIR          |
 | Vis M4                       |         | X, Y (gauche/droite), Z, ZRot   |
 | Vis M5                       |         | Homing Z par détection de poids |
-| Vis à bois                   | 12       | Pour l’envoi des G-code         |
+| Vis à bois                   |        | Pour l’envoi des G-code         |
 | Boitiers de déplacemnts en y | 2        | Imprimées à partir des fichiers Onshape             |
 | Boitiers de déplacemnts en x | 1        | Imprimées à partir des fichiers Onshape             |
 | Roues en V                   | 12       | Imprimées à partir des fichiers Onshape             |
