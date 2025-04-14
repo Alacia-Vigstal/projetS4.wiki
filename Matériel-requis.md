@@ -16,7 +16,6 @@
 | Effecteur                    | 1        | Imprimées à partir des fichiers Onshape             |
 | Attaches imprimées           | 6        | Imprimées à partir des fichiers Onshape             |
 | Boites électriques           | 2        | Imprimées à partir des fichiers Onshape             |
-| autres...                    |         |              |
 
 ---
 
