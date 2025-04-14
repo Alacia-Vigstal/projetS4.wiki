@@ -1,7 +1,7 @@
 
 Schémas ou photos de montage
 
-
+![image](https://github.com/user-attachments/assets/d17f662f-2fb4-489b-855d-bed979180c75)
 
 ---
 
