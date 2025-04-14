@@ -1,9 +1,7 @@
 
-Instructions de câblage;
+Schémas ou photos de montage
 
----
 
-Schémas ou photos de montage;
 
 ---
 
